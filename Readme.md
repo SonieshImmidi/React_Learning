@@ -21,11 +21,10 @@ JavaScript (ES6+)
 React.js
 JSX
 Vite
-
 📂 Project Structure
-text
 react/
 │
+├── node_modules/
 ├── public/
 │
 ├── src/
@@ -46,6 +45,7 @@ react/
 ├── package-lock.json
 ├── README.md
 └── vite.config.js
+
 
 ⚙️ Installation and Setup
 
